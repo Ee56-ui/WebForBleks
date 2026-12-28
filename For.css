@@ -491,11 +491,14 @@ z-index: 10;
 .search-box {
     display: flex;
     align-items: center;
+    Position: relative ;
+    Flex-shrink: 0; 
 }
 
 .search-box input {
     width: 0;
     padding: 0;
+    right: 100%;
     border: 1px solid white;
     transition: 0.4s;
     
@@ -567,6 +570,7 @@ z-index: 10;
     font-size: 18px;
     color: green;
     cursor: pointer;
+   
 }
 
 
