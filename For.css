@@ -669,7 +669,7 @@ z-index: 10;
       background-size: cover;
       max-width: 100%;
       z-index: 1;
-      pointer-events: none;
+  
       height: 100%;
 
 }
